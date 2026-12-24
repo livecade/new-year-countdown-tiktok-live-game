@@ -1,10 +1,10 @@
 # New Year Countdown - Interactive TikTok Live Game
 
-> A countdown to midnight where every gift lights the sky with the sender's name.
+> A countdown to midnight where every gift lights the sky with the sender's picture and name.
 
 ![New Year Countdown](thumbnail.webp)
 
-A night city counts down to midnight in your time zone. Every gift launches a firework with the sender's name, big gifts write it in sparks or draw their profile picture in the sky, and at midnight everything fires at once.
+A night sky counts down to midnight in your time zone. Every gift launches a firework that bursts into the sender's profile picture and name, big gifts take over the whole sky, and at midnight everything fires at once.
 
 **[Play New Year Countdown on Livecade](https://livecade.io/games/new-year-countdown/?utm_source=github&utm_medium=readme&utm_campaign=new-year-countdown)** - runs as a single browser source in OBS, Streamlabs, or TikTok LIVE Studio. Nothing for viewers to install.
 
@@ -15,13 +15,13 @@ Viewers take part with the actions TikTok already gives them: **gifts**, **likes
 | Action | What it does |
 | --- | --- |
 | **Glitter** | A small comet pops into a glitter puff over the roofs with the viewer's name. 20 likes or a follow by default |
-| **Burst** | One rocket and a round burst in one of eight colours, the name under it. A Rose by default |
-| **Heart burst** | A heart-shaped burst. A Finger Heart by default |
-| **Gold willow** | A huge golden willow that hangs and crackles. A Rosa by default |
-| **Name in sparks** | The sender's name written across the sky in sparks. A Doughnut by default |
-| **Jet flyover** | Five jets write the sender's name in coloured smoke, then climb through it and fan out over the city. A Hat and Mustache by default |
+| **Burst** | One rocket that bursts in one of six styles, with the sender's picture in the middle and the name under it. A Rose by default |
+| **Heart burst** | A heart-shaped burst with the sender's picture in a heart. A Finger Heart by default |
+| **Gold willow** | A huge golden willow that hangs and crackles around the sender's picture. A Rosa by default |
+| **Name in sparks** | The sender's picture with their name written in sparks beside it. A Doughnut by default |
+| **Jet flyover** | Five jets write the sender's name in coloured smoke, then climb through it and burst into their picture. A Hat and Mustache by default |
 | **Your picture in sparks** | The sender's profile picture built by twenty rockets, then blown apart into a barrage. A Money Gun by default |
-| **Sky show** | A countdown with the sender's name, five jets, four of their pictures chasing each other into one giant one, and a closing barrage. A Galaxy by default |
+| **Sky show** | A countdown with the sender's name, four fireworks with their picture, then one giant rocket that opens into a huge one, golden rain and a closing barrage. A Galaxy by default |
 
 ## How it works
 
@@ -35,7 +35,7 @@ Every gift launches something with the sender's name. A stack of a hundred Roses
 
 ### Names and faces in sparks
 
-The bigger gifts write the sender's name in sparks or draw their profile picture from its colours, and the latest picture stays small in a corner of the sky.
+The sender's picture is made of the firework's own sparks: it flies out of the burst, glows for a moment, then falls apart and burns out. The latest big picture stays small in a corner of the sky.
 
 ### A finale that credits
 
@@ -43,11 +43,15 @@ At midnight everything fires at once, then the top three of the night are drawn 
 
 ## About the game
 
-New Year Countdown puts a night harbour city on your stream, with a clock tower that shows your local time and a countdown to midnight in your own time zone. Every gift launches a firework with the sender's name hanging under it, likes and follows send up small glitter, and the city fires its own shells between gifts so the sky is never empty.
+New Year Countdown puts a night sky on your stream with a countdown to midnight in your own time zone. Every gift launches a firework that opens into the sender's profile picture, with their name under it. Likes and follows send up small glitter with the viewer's name, and rockets keep going up between gifts, so the sky is never empty.
 
 ### Bigger gifts, different fireworks
 
-Each step up is a new kind of firework, not just more of the same. Out of the box a Rose launches a burst, a Finger Heart a heart, a Rosa a huge golden willow, and a Doughnut writes the sender's name across the sky in sparks. A Hat and Mustache sends five jets across the sky with coloured smoke and the sender's name, a Money Gun draws the sender's profile picture in sparks, and a Galaxy gives them their own midnight: a countdown over the city, every rooftop firing and their picture in the sky. A gift with no trigger of its own still fires by its coin value.
+Each step up is a new kind of firework, not just more of the same. Out of the box a Rose is a burst in one of six styles, a Finger Heart shows the sender's picture in a heart, a Rosa hangs it in a huge golden willow, and a Doughnut writes their name in sparks beside it. A Hat and Mustache sends five jets that write the name in coloured smoke, a Money Gun builds the picture from thousands of sparks, and a Galaxy gives the sender a whole sky show that ends with their picture as one giant firework. A gift with no trigger of its own still fires by its coin value.
+
+### Six places to celebrate
+
+Pick where the fireworks go off: a harbour city with a clock tower that shows your local time, a snowy village, a cherry blossom lake, a tropical beach, a desert palace or an old town on a river. Or choose the see-through background and let them play over your own camera.
 
 ### Midnight
 
@@ -65,7 +69,8 @@ In the last minute the clock grows, and the last ten seconds are giant numbers o
 - **Count down to** - New Year's midnight, a one-minute test of the whole finale, or any date and time you choose
 - **Midnight in** - Your own time zone, or one of about thirty cities
 - **Midnight message** - Your own words in sparks at midnight instead of Happy New Year
-- **Background** - The night city, or see-through so the fireworks play over your own camera or scene
+- **Other gifts launch fireworks** - A gift with no trigger of its own still launches a firework by its coins. On by default
+- **Background** - A night city, a snowy village, a cherry blossom lake, a tropical beach, a desert palace, an old town on a river, or see-through so the fireworks play over your own camera or scene
 - **Clock and titles** - The colour of the countdown and the greeting
 
 ## Languages
@@ -98,7 +103,7 @@ Within ten minutes of midnight the finale plays as soon as the game starts. Late
 <details>
 <summary><strong>What does a flood of gifts look like?</strong></summary>
 
-Every gift still launches its own firework with the sender's name. The launches speed up as the line grows, the biggest gifts go to the front of the line, and senders take turns, so one huge stack never hides everyone else.
+Every gift still launches its own firework with the sender's name. The launches speed up as the line grows, the biggest gifts go to the front of the line, and senders take turns, so one huge stack never hides everyone else. In a very big rush some fireworks carry only the name, so the pictures never cover each other.
 
 </details>
 
